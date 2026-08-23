@@ -29,6 +29,12 @@ Apple Store modern giriş sayfasının HTML5 ve CSS3 ile geliştirilen piksel od
   - `align-items: flex-end` ile alt tabana hizalı dengeli kart yapısı
   - Hover anında hafif büyüme efekti (`transform: scale(1.05)`)
 
+- [x] **Son Çıkanlar Ürün Kartları (Product Shelf):**
+  - iPhone 17 Pro, MacBook Neo, iPhone 17e, AirPods Max 2 ve MacBook Pro kartları
+  - MacBook Air ve iPad Air kartlarıyla genişletilmiş ürün vitrini
+  - Açık ve koyu kart temaları, ürün görselleri ve fiyat bilgileri
+  - Hover büyüme efekti ve yatay kaydırılabilir kart düzeni
+
 ---
 
 ## 🛠️ Kullanılan Teknolojiler
@@ -56,5 +62,6 @@ apple-landing-page-clone/
 │   └── style.css
 ├── assets/
 │   └── images/
-│       └── nav-section1/
+│       ├── nav-section1/
+│       └── shelf-section/
 └── README.md

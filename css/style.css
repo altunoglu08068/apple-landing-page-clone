@@ -214,3 +214,145 @@ body {
     white-space: nowrap;
     /* Metinlerin tek satırda kalmasını sağladım. */
 }
+
+/* -------------------------------------------------------------
+   SON ÇIKANLAR VITRINI (SHELF / CARD SLIDER)
+   ------------------------------------------------------------- */
+.shelf-section {
+    padding: 60px 48px;
+}
+
+/* Bölüm Başlığı */
+.shelf-header h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #6e6e73;
+    /* Gri ton */
+    margin-bottom: 24px;
+}
+
+.shelf-header h2 span {
+    color: #1d1d1f;
+    /* Koyu siyah vurgu */
+}
+
+/* Kartların Dizildiği Yatay Kaydırma Alanı */
+.card-slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; /* Yatay kaydırma için kullandım. */
+    scroll-behavior: smooth; /* Kaydırma davranışını yumuşak hale getirdim. */
+    scrollbar-width: none; /* Firefox'ta kaydırma çubuğunu gizledim. */
+    padding: 12px 8px 20px;
+}
+
+.card-slider::-webkit-scrollbar {
+    display: none; /* Chrome, Safari ve Opera'da kaydırma çubuğunu gizledim. */
+}
+
+/* Kartın Genel İskeleti */
+.store-card {
+    position: relative;
+    /* Kart içindeki metinlerin konumunu göreceli olarak ayarladım. */
+    width: 400px;
+    height: 500px;
+    flex-shrink: 0; /* Kartların yatay kaydırma sırasında küçülmesini engelledim. */
+    border-radius: 28px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* Kart içeriğinin taşmasını engelledim. */
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.store-card:hover {
+    transform: scale(1.015);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Kart Renk Temaları */
+.card-dark {
+    background-color: #000000;
+    color: #f5f5f7;
+}
+
+.card-light {
+    background-color: #ffffff;
+    color: #1d1d1f;
+}
+
+/* Kart İçi Metin Düzeni */
+.card-info {
+    position: relative;
+    z-index: 2;
+    /* Kart içindeki metinlerin görselin üstünde kalmasını sağladım. */
+    /* Yazının görsel üstünde kalmasını sağlar */
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.card-tag {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    /* Harfler arasındaki boşluğu biraz azaltır */
+    text-transform: uppercase;
+    /* Metni büyük harfe çevirir */
+}
+
+.tag-orange {
+    color: #b64400;
+    /* Apple'ın turuncu "YENİ" etiketi */
+}
+
+.card-tag-empty {
+    visibility: hidden;
+    /* Etiket yoksa boşluk bırakmak için görünmez yapıldı. */
+}
+
+.card-title {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.15; /* Satır yüksekliğini ayarladım. */
+}
+
+.card-desc {
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 4px; /* Başlık ile açıklama arasına boşluk ekledim. */
+}
+
+.card-price {
+    font-size: 14px;
+    font-weight: 400;
+    color: #86868b;
+    margin-top: 2px;
+}
+
+/* Kart İçi Görsel Konumlandırma */
+.card-image-wrap {
+    position: absolute;
+    /* Görselin kartın içinde konumlandırılmasını sağladım. */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 1;
+    /* Görselin yazının arkasında kalmasını sağladım. */
+}
+
+.card-image-wrap img {
+    max-width: 100%;
+    /* Görselin kapsayıcıya sığmasını sağladım. */
+    height: auto;
+    /* Görselin orantılı olarak boyutlandırılmasını sağladım. */
+    object-fit: contain;
+    /* Görselin bozulmadan sığmasını sağladım. */
+    display: block;
+    /* Görselin blok seviyesinde olmasını sağladım. */
+}
