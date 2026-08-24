@@ -226,14 +226,14 @@ body {
 .shelf-header h2 {
     font-size: 28px;
     font-weight: 600;
-    color: #6e6e73;
-    /* Gri ton */
+    color: #1d1d1f;
+    /* Koyu siyah */
     margin-bottom: 24px;
 }
 
 .shelf-header h2 span {
-    color: #1d1d1f;
-    /* Koyu siyah vurgu */
+    color: #6e6e73;
+    /* Gri vurgu */
 }
 
 /* Kartların Dizildiği Yatay Kaydırma Alanı */
@@ -243,6 +243,8 @@ body {
     overflow-x: auto; /* Yatay kaydırma için kullandım. */
     scroll-behavior: smooth; /* Kaydırma davranışını yumuşak hale getirdim. */
     scrollbar-width: none; /* Firefox'ta kaydırma çubuğunu gizledim. */
+    width: calc(100% + 16px);
+    margin-left: -8px;
     padding: 12px 8px 20px;
 }
 
@@ -292,6 +294,16 @@ body {
     display: flex;
     flex-direction: column;
     gap: 6px;
+}
+
+.card-info .card-tag {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.card-info .card-title {
+    margin-top: 20px;
 }
 
 .card-tag {
