@@ -110,7 +110,7 @@ body {
 
 .store-header {
     display: flex;
-    align-items: flex-end;
+    align-items: center;
     justify-content: space-between;
     text-align: center;
     padding: 40px 48px 6px;
