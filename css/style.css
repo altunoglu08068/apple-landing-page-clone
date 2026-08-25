@@ -222,6 +222,11 @@ body {
     padding: 60px 48px;
 }
 
+.help-section {
+    padding-top: 0;
+    margin-top: -40px;
+}
+
 /* Bölüm Başlığı */
 .shelf-header h2 {
     font-size: 28px;
@@ -285,12 +290,15 @@ body {
     color: #1d1d1f;
 }
 
+.card-specialist {
+    background-color: #e8f0ff;
+}
+
 /* Kart İçi Metin Düzeni */
 .card-info {
     position: relative;
     z-index: 2;
     /* Kart içindeki metinlerin görselin üstünde kalmasını sağladım. */
-    /* Yazının görsel üstünde kalmasını sağlar */
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -320,9 +328,14 @@ body {
     /* Apple'ın turuncu "YENİ" etiketi */
 }
 
+.tag-today {
+    color: #4d4d52;
+    text-transform: none;
+}
+
 .card-tag-empty {
     visibility: hidden;
-    /* Etiket yoksa boşluk bırakmak için görünmez yapıldı. */
+    /* Etiket yoksa boşluk bırakmak için görünmez yaptım. */
 }
 
 .card-title {
@@ -348,9 +361,11 @@ body {
 .card-image-wrap {
     position: absolute;
     /* Görselin kartın içinde konumlandırılmasını sağladım. */
+    top: 0;
     bottom: 0;
     left: 0;
     width: 100%;
+    height: 100%;
     display: flex;
     justify-content: center;
     align-items: flex-end;
@@ -359,12 +374,13 @@ body {
 }
 
 .card-image-wrap img {
-    max-width: 100%;
-    /* Görselin kapsayıcıya sığmasını sağladım. */
-    height: auto;
-    /* Görselin orantılı olarak boyutlandırılmasını sağladım. */
-    object-fit: contain;
-    /* Görselin bozulmadan sığmasını sağladım. */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     display: block;
     /* Görselin blok seviyesinde olmasını sağladım. */
+}
+
+.card-specialist .card-image-wrap img {
+    mix-blend-mode: multiply;
 }
