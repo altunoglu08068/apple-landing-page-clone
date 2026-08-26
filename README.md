@@ -40,6 +40,11 @@ Apple Store modern giriş sayfasının HTML5 ve CSS3 ile geliştirilen piksel od
   - Apple Uzmanı, Apple Intelligence ve Today at Apple kartları
   - `shelf-section2` görselleriyle desteklenen dört yatay kaydırılabilir kart
 
+- [x] **Responsive Tasarım:**
+  - Mobil, tablet ve masaüstü ekranlara uyumlu düzen
+  - Mobilde yatay kaydırılabilir navbar ve ürün vitrinleri
+  - Ekran genişliğine göre uyarlanan başlıklar, boşluklar ve kartlar
+
 ---
 
 ## 🛠️ Kullanılan Teknolojiler
@@ -71,3 +76,4 @@ apple-landing-page-clone/
 │       ├── shelf-section1/
 │       └── shelf-section2/
 └── README.md
+```
