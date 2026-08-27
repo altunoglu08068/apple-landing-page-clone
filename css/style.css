@@ -17,45 +17,37 @@ body {
 
 .navbar {
     position: sticky;
-    /* Navbar'ı sayfanın üst kısmına yapışık hale getirdim. */
+    /* Sayfa kayarken navbar'ın en üstte sabit kalmasını sağladım. */
     top: 0;
-    /* Sayfanın üst kısmına yapışık olacak şekilde konumlandırdım. */
+    /* Sabitlenme konumunu sayfanın en tepesi olarak belirledim. */
     z-index: 1000;
-    /* Navbar'ın diğer içeriklerin üzerinde görünmesini sağladım. */
+    /* Navbar'ın diğer içeriklerin üstünde görünmesini sağladım. */
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 2.2rem;
-    /* Linkler arası eşit boşluk oluşturmak için gap kullandım. */
     height: 44px;
-    /* Standart Apple navbar yüksekliği */
     background-color: rgba(255, 255, 255, 0.8);
     backdrop-filter: blur(20px);
-    /* Arka planı bulanıklaştırmak için backdrop-filter kullandım. */
+    /* Arka planı bulanıklaştırmak için ekledim. */
     -webkit-backdrop-filter: blur(20px);
-    /* Safari için vendor prefix ekledim. */
+    /* Safari için destek ekledim. */
     border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-    /* Alt çizgi ekledim. */
     padding: 0 16px;
-    /* Ekran küçüldüğünde linkler kenarlara yapışmasın istedim. */
     max-width: 100%;
 }
 
 .navbar a {
     text-decoration: none;
-    /* Linklerin altındaki çizgiyi kaldırdım. */
     color: #1d1d1f;
     font-size: 12px;
     font-weight: 400;
     opacity: 0.8;
-    /* Linklerin başlangıçta biraz şeffaf olmasını sağladım. */
     transition: opacity 0.3s ease;
-    /* Hover efektinin yumuşak geçişle gerçekleşmesini sağladım. */
 }
 
 .navbar a:hover {
-    opacity: 1;
-    /* Hover durumunda linklerin tamamen görünür olmasını sağladım. */
+    opacity: 1; /* Hover durumunda opaklığı artırdım. */
 }
 
 /* -------------------------------------------------------------
@@ -76,6 +68,7 @@ body {
 
 .info p {
     line-height: 1.4;
+    /* Satır yüksekliğini ayarladım. */
 }
 
 .info sup {
@@ -85,6 +78,7 @@ body {
 
 .info-link {
     display: inline-flex;
+    /* Linki yatay olarak hizalamak için inline-flex kullandım. */
     align-items: center;
     gap: 4px;
     color: #0071e3;
@@ -143,12 +137,10 @@ body {
    ------------------------------------------------------------- */
 .apple-chapter-section {
     position: relative;
-    /* Bu bölümün konumunu göreceli olarak ayarladım. */
+    /* İçerik için göreceli konumlandırma alanı oluşturdum. */
     width: 100%;
     max-width: none;
-    /* Sayfadaki maksimum genişliği verdim. */
     margin: 0;
-    /* Sayfada ortalanmasını sağladım. */
     padding: 48px 48px 0;
     display: flex;
     align-items: center;
@@ -159,18 +151,17 @@ body {
     align-items: flex-end;
     gap: 32px;
     overflow-x: auto;
-    /* Yatay kaydırma için kullandım. */
     scroll-behavior: smooth;
-    /* Kaydırma davranışını yumuşak hale getirdim. */
+    /* Kaydırmayı yumuşattım. */
     scrollbar-width: none;
-    /* Firefox'ta kaydırma çubuğunu gizledim. */
+    /* Firefox'ta çubuğu gizledim. */
     padding: 12px 0;
     width: 100%;
 }
 
 .nav-slider::-webkit-scrollbar {
+    /* Chrome, Safari ve Opera için çubuğu gizledim. */
     display: none;
-    /* Chrome, Safari ve Opera'da kaydırma çubuğunu gizledim. */
 }
 
 .nav-item {
@@ -179,27 +170,21 @@ body {
     align-items: center;
     text-decoration: none;
     flex-shrink: 0;
-    /* Linklerin küçülmesini engelledim. */
+    /* Küçük ekranlarda öğelerin daralmasını önledim. */
     min-width: 82px;
-    /* Linklerin minimum genişliğini verdim. */
 }
 
 .nav-item img {
     height: 72px;
-    /* Resimlerin yüksekliğini sabitledim. */
     width: auto;
-    /* Resimlerin orantılı olarak boyutlandırılmasını sağladım. */
     object-fit: contain;
-    /* Resimlerin bozulmadan sığmasını sağladım. */
+    /* Görsel oranını korudum. */
     margin-bottom: 14px;
-    /* Resim ile başlık arasına boşluk ekledim. */
     transition: transform 0.2s ease;
-    /* Hover durumunda resmin hafifçe büyümesini sağladım. */
 }
 
 .nav-item:hover img {
     transform: scale(1.05);
-    /* Hover durumunda resmin %5 büyümesini sağladım. */
 }
 
 .nav-item span {
@@ -212,7 +197,6 @@ body {
     color: #1d1d1f;
     font-weight: 500;
     white-space: nowrap;
-    /* Metinlerin tek satırda kalmasını sağladım. */
 }
 
 /* -------------------------------------------------------------
@@ -227,49 +211,58 @@ body {
     margin-top: -40px;
 }
 
+.help-section .shelf-header h2 {
+    margin-bottom: 24px;
+}
+
+.help-section .card-slider {
+    padding-top: 12px;
+}
+
 /* Bölüm Başlığı */
+.shelf-header {
+    padding-top: 10px;
+}
+
 .shelf-header h2 {
     font-size: 28px;
     font-weight: 600;
     color: #1d1d1f;
-    /* Koyu siyah */
     margin-bottom: 24px;
 }
 
 .shelf-header h2 span {
     color: #6e6e73;
-    /* Gri vurgu */
 }
 
 /* Kartların Dizildiği Yatay Kaydırma Alanı */
 .card-slider {
     display: flex;
     gap: 20px;
-    overflow-x: auto; /* Yatay kaydırma için kullandım. */
-    scroll-behavior: smooth; /* Kaydırma davranışını yumuşak hale getirdim. */
-    scrollbar-width: none; /* Firefox'ta kaydırma çubuğunu gizledim. */
-    width: calc(100% + 16px);
-    margin-left: -8px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    width: calc(100% + 16px); /* Kartların kaydırma alanının genişliğini artırdım. */
+    margin-left: -8px; /* Kartların kaydırma alanının sol boşluğunu kaldırdım. */
     padding: 12px 8px 20px;
 }
 
 .card-slider::-webkit-scrollbar {
-    display: none; /* Chrome, Safari ve Opera'da kaydırma çubuğunu gizledim. */
+    display: none;
 }
 
 /* Kartın Genel İskeleti */
 .store-card {
     position: relative;
-    /* Kart içindeki metinlerin konumunu göreceli olarak ayarladım. */
     width: 400px;
     height: 500px;
-    flex-shrink: 0; /* Kartların yatay kaydırma sırasında küçülmesini engelledim. */
+    flex-shrink: 0;
     border-radius: 28px;
     padding: 32px;
     display: flex;
     flex-direction: column;
-    overflow: hidden; /* Kart içeriğinin taşmasını engelledim. */
-    cursor: pointer;
+    overflow: hidden;
+    /* Görsellerin kart dışına taşmasını önledim. */
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -298,7 +291,7 @@ body {
 .card-info {
     position: relative;
     z-index: 2;
-    /* Kart içindeki metinlerin görselin üstünde kalmasını sağladım. */
+    /* Metni görselin üzerinde tuttum. */
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -318,14 +311,11 @@ body {
     font-size: 12px;
     font-weight: 600;
     letter-spacing: -0.01em;
-    /* Harfler arasındaki boşluğu biraz azaltır */
     text-transform: uppercase;
-    /* Metni büyük harfe çevirir */
 }
 
 .tag-orange {
     color: #b64400;
-    /* Apple'ın turuncu "YENİ" etiketi */
 }
 
 .tag-today {
@@ -335,19 +325,18 @@ body {
 
 .card-tag-empty {
     visibility: hidden;
-    /* Etiket yoksa boşluk bırakmak için görünmez yaptım. */
 }
 
 .card-title {
     font-size: 28px;
     font-weight: 600;
-    line-height: 1.15; /* Satır yüksekliğini ayarladım. */
+    line-height: 1.15;
 }
 
 .card-desc {
     font-size: 15px;
     font-weight: 400;
-    margin-top: 4px; /* Başlık ile açıklama arasına boşluk ekledim. */
+    margin-top: 4px;
 }
 
 .card-price {
@@ -360,7 +349,6 @@ body {
 /* Kart İçi Görsel Konumlandırma */
 .card-image-wrap {
     position: absolute;
-    /* Görselin kartın içinde konumlandırılmasını sağladım. */
     top: 0;
     bottom: 0;
     left: 0;
@@ -370,19 +358,112 @@ body {
     justify-content: center;
     align-items: flex-end;
     z-index: 1;
-    /* Görselin yazının arkasında kalmasını sağladım. */
+    /* Görseli metnin arkasında tuttum. */
 }
 
 .card-image-wrap img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    /* Görseli kartı dolduracak şekilde kırptım. */
     display: block;
-    /* Görselin blok seviyesinde olmasını sağladım. */
 }
 
 .card-specialist .card-image-wrap img {
     mix-blend-mode: multiply;
+}
+
+/* Neden Apple Store kartları */
+.why-apple-store {
+    padding-top: 0;
+    margin-top: -30px;
+}
+
+.why-apple-store .shelf-header h2 {
+    margin-bottom: 24px;
+}
+
+.why-card-slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 12px 8px 24px;
+    scrollbar-width: none;
+    width: calc(100% + 16px);
+    margin-left: -8px;
+}
+
+.why-card-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.why-card {
+    width: 320px;
+    height: 250px;
+    flex: 0 0 320px;
+    padding: 28px 24px;
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-card:hover {
+    transform: scale(1.015);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+}
+
+.why-card svg {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+    margin-bottom: 6px;
+}
+
+.why-card svg path:not([fill="none"]) {
+    fill: currentColor;
+    /* İkonun kartın rengini kullanmasını sağladım. */
+}
+
+.why-card-green {
+    color: #008a16;
+}
+
+.why-card-purple {
+    color: #a435f0;
+}
+
+.why-card-app {
+    color: #3f6fbd;
+}
+
+.why-card-customize {
+    color: #1d1d1f;
+}
+
+.why-card-customize .why-card-icon {
+    width: 56px;
+    height: 56px;
+}
+
+.why-card h3 {
+    margin: 0;
+    color: #1d1d1f;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.why-card-purple h3 span {
+    color: #a435f0;
+    font-size: 19px;
+}
+
+.why-card-app h3 span {
+    color: #3f6fbd;
 }
 
 /* -------------------------------------------------------------
@@ -477,7 +558,18 @@ body {
         padding: 24px;
     }
 
+    .why-card {
+        width: 280px;
+        height: 240px;
+        flex: 0 0 280px;
+        padding: 24px 20px;
+    }
+
     .card-title {
         font-size: 25px;
+    }
+
+    .why-card h3 {
+        font-size: 18px;
     }
 }

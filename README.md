@@ -40,10 +40,16 @@ Apple Store modern giriş sayfasının HTML5 ve CSS3 ile geliştirilen piksel od
   - Apple Uzmanı, Apple Intelligence ve Today at Apple kartları
   - `shelf-section2` görselleriyle desteklenen dört yatay kaydırılabilir kart
 
+- [x] **Neden Apple Store? Bölümü:**
+  - Ödeme seçenekleri, kişiselleştirme, ücretsiz gönderim ve Apple Store uygulaması kartları
+  - Mac kişiselleştirme kartı ve renkli inline SVG ikonlar
+  - Yatay kaydırma ve kartların üzerine gelince büyüme efekti
+
 - [x] **Responsive Tasarım:**
   - Mobil, tablet ve masaüstü ekranlara uyumlu düzen
   - Mobilde yatay kaydırılabilir navbar ve ürün vitrinleri
   - Ekran genişliğine göre uyarlanan başlıklar, boşluklar ve kartlar
+  - Bölüm başlıkları ve kartların ortak yatay hizası
 
 ---
 
@@ -76,5 +82,7 @@ apple-landing-page-clone/
 │       ├── nav-section1/
 │       ├── shelf-section1/
 │       └── shelf-section2/
+├── js/
+│   └── script.js
 └── README.md
 ```
