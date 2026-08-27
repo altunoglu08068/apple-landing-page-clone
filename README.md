@@ -58,8 +58,9 @@ Apple Store modern giriş sayfasının HTML5 ve CSS3 ile geliştirilen piksel od
 
 Bu proje statik bir web sayfasıdır. Görüntülemek için:
 
-1. Proje klasöründeki `index.html` dosyasına çift tıklayarak doğrudan herhangi bir tarayıcıda açabilirsiniz.
-2. Veya VS Code kullanıyorsanız **Live Server** eklentisi ile tek tıkla çalıştırabilirsiniz.
+1. **Canlı demoyu görüntülemek için:** [Apple Store Homepage Clone](https://altunoglu08068.github.io/apple-landing-page-clone/)
+2. Proje klasöründeki `index.html` dosyasına çift tıklayarak doğrudan herhangi bir tarayıcıda açabilirsiniz.
+3. Veya VS Code kullanıyorsanız **Live Server** eklentisi ile tek tıkla çalıştırabilirsiniz.
 
 ---
 
