@@ -45,6 +45,12 @@ Apple Store modern giriş sayfasının HTML5 ve CSS3 ile geliştirilen piksel od
   - Mac kişiselleştirme kartı ve renkli inline SVG ikonlar
   - Yatay kaydırma ve kartların üzerine gelince büyüme efekti
 
+- [x] **Aksesuarlar Vitrini (Accessories Shelf):**
+  - "Yeni ve büyüleyici" ile "Tüm aksesuarları keşfedin" özel başlık ve vitrin kartları
+  - Kılıf, MagSafe şarj cihazı, kordon, klavye ve pil aksesuarları için dikey ürün kartı mimarisi
+  - Farklı renk seçeneklerini gösteren etkileşimli renk paletleri (swatches)
+  - Orijinal Apple Store hiyerarşisine uygun başlık, etiket ve fiyat hizalaması
+
 - [x] **Responsive Tasarım:**
   - Mobil, tablet ve masaüstü ekranlara uyumlu düzen
   - Mobilde yatay kaydırılabilir navbar ve ürün vitrinleri
@@ -81,8 +87,8 @@ apple-landing-page-clone/
 │   └── images/
 │       ├── nav-section1/
 │       ├── shelf-section1/
-│       └── shelf-section2/
+│       ├── shelf-section2/
+│       └── shelf-section3/
 ├── js/
 │   └── script.js
 └── README.md
-```
