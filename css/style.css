@@ -5,7 +5,8 @@
     box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
     max-width: 100%;
     overflow-x: hidden;
 }
@@ -426,10 +427,21 @@ body {
     fill: currentColor;
 }
 
-.why-card-green { color: #008a16; }
-.why-card-purple { color: #a435f0; }
-.why-card-app { color: #3f6fbd; }
-.why-card-customize { color: #1d1d1f; }
+.why-card-green {
+    color: #008a16;
+}
+
+.why-card-purple {
+    color: #a435f0;
+}
+
+.why-card-app {
+    color: #3f6fbd;
+}
+
+.why-card-customize {
+    color: #1d1d1f;
+}
 
 .why-card h3 {
     margin: 0;
@@ -550,18 +562,53 @@ body {
     border: 1px solid rgba(0, 0, 0, 0.06);
 }
 
-.swatch-pink { background-color: #ff5e67; }
-.swatch-yellow { background-color: #f7e096; }
-.swatch-green { background-color: #9cb89c; }
-.swatch-black { background-color: #2b2b2b; }
-.swatch-purple { background-color: #72627e; }
-.swatch-orange { background-color: #f56c36; }
-.swatch-navy { background-color: #2b3948; }
-.swatch-white { background-color: #f5f5f7; }
-.swatch-charcoal { background-color: #4b4b4e; }
-.swatch-light-blue { background-color: #c5d3dc; }
-.swatch-tan { background-color: #d1c1ab; }
-.swatch-silver { background-color: #e0e0e0; }
+.swatch-pink {
+    background-color: #ff5e67;
+}
+
+.swatch-yellow {
+    background-color: #f7e096;
+}
+
+.swatch-green {
+    background-color: #9cb89c;
+}
+
+.swatch-black {
+    background-color: #2b2b2b;
+}
+
+.swatch-purple {
+    background-color: #72627e;
+}
+
+.swatch-orange {
+    background-color: #f56c36;
+}
+
+.swatch-navy {
+    background-color: #2b3948;
+}
+
+.swatch-white {
+    background-color: #f5f5f7;
+}
+
+.swatch-charcoal {
+    background-color: #4b4b4e;
+}
+
+.swatch-light-blue {
+    background-color: #c5d3dc;
+}
+
+.swatch-tan {
+    background-color: #d1c1ab;
+}
+
+.swatch-silver {
+    background-color: #e0e0e0;
+}
 
 .swatch-more {
     font-size: 12px;
