@@ -53,8 +53,10 @@ Apple Store modern giriş sayfasının HTML5 ve CSS3 ile geliştirilen piksel od
 
 - [x] **Responsive Tasarım:**
   - Mobil, tablet ve masaüstü ekranlara uyumlu düzen
+  - 240 px ve altındaki Apple Watch boyutlarındaki ekranlar için kompakt yerleşim
   - Mobilde yatay kaydırılabilir navbar ve ürün vitrinleri
   - Ekran genişliğine göre uyarlanan başlıklar, boşluklar ve kartlar
+  - Aksesuar tanıtım görsellerini kırpmadan gösteren duyarlı görsel yerleşimi
   - Bölüm başlıkları ve kartların ortak yatay hizası
 
 ---
